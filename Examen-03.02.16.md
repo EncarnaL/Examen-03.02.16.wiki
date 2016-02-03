@@ -50,3 +50,7 @@ Es una plataforma creada para facilitar el desarrollo colaborativo de software, 
 
 Programas similares:
  BitBucke, GitLab, Codeplane, SourceForge, Launchpad, etc.
+
+**FORMULARIOS - PLANTILLAS**
+
+`Un formulario` es un conjunto de casillas que se puede añadir a una página y que permite recoger datos que introduce el usuario para luego procesarlos.
