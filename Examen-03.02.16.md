@@ -60,3 +60,5 @@ Programas similares:
 **FRAMEWORK**
 
 Es una serie de archivos y directorios cuyo propósito es facilitar la creación de aplicaciones incorporando diferentes funcionalidades ya desarrolladas y probadas, esto para un determinado lenguaje de programación.
+
+Django, Kohana, Symfony, Pylons, Yii entre otros.
