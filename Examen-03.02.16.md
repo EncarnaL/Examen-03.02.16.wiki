@@ -56,3 +56,7 @@ Programas similares:
 `Un formulario` es un conjunto de casillas que se puede añadir a una página y que permite recoger datos que introduce el usuario para luego procesarlos.
 
 `Una plantilla` se utiliza como base para crear varias páginas con un diseño similar pero con distinto contenido. Un administrador de la web puede diseñar las plantillas propias de su sitio web y luego distribuirlas entre los contribuyentes para que las utilicen en el diseño de páginas HTML. De esta forma se asegura cierta uniformidad en las páginas de un sitio web.
+
+**FRAMEWORK**
+
+Es una serie de archivos y directorios cuyo propósito es facilitar la creación de aplicaciones incorporando diferentes funcionalidades ya desarrolladas y probadas, esto para un determinado lenguaje de programación.
