@@ -15,7 +15,7 @@ Javascript es un lenguaje con muchas posibilidades, utilizado para crear pequeñ
 
 _Servidor:_ Es el equipo encargado del mando de la red, este equipo puede entrar y salir en cualquier equipo, router, ftp etc. en la red.
 
-_Cliente: _Es el equipo con un acceso restringido solo puede entrar a partes donde el servidor le de permiso, de otra manera no lo podrá hacer.
+_Cliente:_ Es el equipo con un acceso restringido solo puede entrar a partes donde el servidor le de permiso, de otra manera no lo podrá hacer.
 
 
 **CMS**
@@ -27,4 +27,26 @@ Un CMS es un programa desarrollado para que cualquier usuario pueda administrar 
 
 Es un editor de código muy rápido y sofisticado que nos permitirá ejecutar un montón de tareas de forma muy rápida y sencilla. Soporte muchos lenguajes de programación y dispone de un sistema de instalación de paquetes adiciones que amplían sus características de forma ilimitada.
 
+Programas similares son:
 
+Notepad++, Vim, Komodo Edit, jEdit, etc.
+
+**TERMINAL, USO, TIPOS**
+_Terminal_
+ Dispositivo, generalmente formado por una pantalla y un teclado, de entrada o de salida de información que se comunica de manera remota con un ordenador central.
+
+_Tipos_
+
+Servidor, Pantalla, teclado, impresora 
+
+_Uso_
+
+Para conectar varios ordenadores a un servidor central.
+
+
+**Github**
+
+Es una plataforma creada para facilitar el desarrollo colaborativo de software, nos permite alojar proyectos en la web gratuitamente, por lo general de forma pública, aunque podemos alojar los proyectos de modo privado, si pagamos una pequeña suscripción mensual.
+
+Programas similares:
+ BitBucke, GitLab, Codeplane, SourceForge, Launchpad, etc.
